@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V-Chain | Login</title>
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <main class="left-container">
+
+        <!-- Left Side -->
+        <div class="login-left">
+
+            <div class="brand">
+                <div class="brand-icon"><i class="fa-solid fa-car"></i></div>
+                <span>V-CHAIN</span>
+            </div>
+
+            <div class="hero-content">
+
+                <span class="small-title">DECENTRALIZED VEHICLE MARKETPLACE</span>
+
+                <h1>
+                    Own Your Vehicle.<br>
+                    <span>Own Your Future.</span>
+                </h1>
+
+                <p>
+                    A decentralized marketplace for secure,
+                    transparent and blockchain-verified vehicle ownership.
+                </p>
+
+                <div class="features">
+
+                    <div class="feature">
+                        <div class="feature-icon">&#10003</div>
+                        <div>
+                            <strong>Blockchain Verified</strong>
+                            <p>Ownership recorded securely on-chain.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-icon">&#9672</div>
+                        <div>
+                            <strong>Digital Ownership</strong>
+                            <p>Vehicles represented as unique digital assets.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-icon">&#8599</div>
+                        <div>
+                            <strong>Secure Transfers</strong>
+                            <p>Transfer ownership directly through blockchain.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="left-footer">
+                &#169; 2026 V-Chain. Decentralized Vehicle Ownership.
+            </div>
+
+        </div>
+
+
+        <!-- Login Side -->
+        <section class="auth-form-section">
+
+            <div class="auth-card">
+
+                <div class="mobile-logo">
+                    <div class="brand-logo">
+                        <div class="brand-icon"><i class="fa-solid fa-car"></i></div>
+                    </div>
+
+                    <h2>V-Chain</h2>
+                </div>
+
+
+                <div class="form-heading">
+
+                    <p class="form-label">
+                        WELCOME BACK
+                    </p>
+
+                    <h2>Sign in to V-Chain</h2>
+
+                    <p>
+                        Access your digital vehicle ownership dashboard.
+                    </p>
+
+                </div>
+
+
+                <form id="loginForm">
+
+
+                    <!-- Email -->
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="you@example.com"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Password -->
+
+                    <div class="form-group">
+
+                        <div class="label-row">
+
+                            <label for="password">
+                                Password
+                            </label>
+
+                            <a href="#" id="forgotPassword">
+                                Forgot password?
+                            </a>
+
+                        </div>
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Remember -->
+
+                    <div class="remember-row">
+
+                        <label>
+
+                            <input
+                                type="checkbox"
+                                id="remember"
+                            >
+
+                            <span>Remember me</span>
+
+                        </label>
+
+                    </div>
+
+
+                    <!-- Login -->
+
+                    <button
+                        type="submit"
+                        class="primary-auth-button"
+                    >
+                        Sign In
+                    </button>
+
+
+                    <!-- Divider -->
+
+                    <div class="divider">
+
+                        <span>OR</span>
+
+                    </div>
+
+
+                    <!-- Wallet -->
+
+                    <button
+                        type="button"
+                        class="wallet-auth-button"
+                        id="walletLogin"
+                    >
+
+                        <span class="wallet-icon">
+                            ◈
+                        </span>
+
+                        Connect Wallet
+
+                    </button>
+
+
+                </form>
+
+
+                <!-- Register -->
+
+                <div class="auth-footer">
+
+                    <span>
+                        Don't have an account?
+                    </span>
+
+                    <a href="register.html">
+                        Create an account
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/login.js"></script>
+
+</body>
+
+</html>

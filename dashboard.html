@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V-Chain | Vehicle Ownership Marketplace</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="brand">
+                <div class="brand-icon"><i class="fa-solid fa-car"></i></div>
+                <span>V-CHAIN</span>
+        </div>
+
+        <nav class="navigation">
+
+            <a href="#" class="nav-link active">
+                <span>&#9638;</span>
+                Dashboard
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>&#9671;</span>
+                Marketplace
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>&#65291;</span>
+                Register Vehicle
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>&#9638;</span>
+                My Garage
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>&#8596;</span>
+                Transactions
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>&#10003;</span>
+                Hash Verification
+            </a>
+
+            <!-- Logout -->
+
+            <a
+                href="#"
+                class="nav-link logout-link"
+                id="logoutButton"
+            >
+                <span>&#10140;</span>
+                Logout
+            </a>
+
+        </nav>
+
+        <div class="network-status">
+
+            <div class="status-dot"></div>
+
+            <div>
+                <small>Network</small>
+                <strong>Ethereum Testnet</strong>
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="top-header">
+
+            <div>
+                <p class="page-label">
+                    DECENTRALIZED VEHICLE MARKETPLACE
+                </p>
+
+                <h1>Dashboard</h1>
+
+                <p class="welcome-message">
+                    Welcome back, <strong id="userName">User</strong>
+                </p>
+            </div>
+
+            <div class="header-actions">
+
+                <div class="wallet-status">
+
+                    <span class="wallet-status-label">
+                        Wallet
+                    </span>
+
+                    <span
+                        class="wallet-status-value"
+                        id="walletStatus">
+
+                        Not Connected
+                    </span>
+
+                </div>
+
+                <button
+                    class="wallet-button"
+                    id="dashboardWalletButton"
+                    type="button">
+                    
+                    Connect MetaMask
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- Statistics -->
+        <section class="statistics">
+
+            <div class="stat-card">
+                <span>Total Vehicles</span>
+                <h2>128</h2>
+                <p>+12 this month</p>
+            </div>
+
+            <div class="stat-card">
+                <span>Total Transactions</span>
+                <h2>436</h2>
+                <p>+28 this week</p>
+            </div>
+
+            <div class="stat-card">
+                <span>Vehicle Owners</span>
+                <h2>94</h2>
+                <p>+7 this month</p>
+            </div>
+
+            <div class="stat-card">
+                <span>Vehicles For Sale</span>
+                <h2>31</h2>
+                <p>Across 6 categories</p>
+            </div>
+
+        </section>
+
+
+        <!-- Dashboard Content -->
+        <section class="dashboard-grid">
+
+
+            <!-- Recent Activity -->
+            <div class="panel">
+
+                <div class="panel-header">
+
+                    <div>
+                        <h2>Recent Blockchain Activity</h2>
+                        <span>Latest marketplace activity</span>
+                    </div>
+
+                    <span class="live-indicator">
+                        &#9679; LIVE
+                    </span>
+
+                </div>
+
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>TYPE</th>
+                            <th>VEHICLE</th>
+                            <th>FROM</th>
+                            <th>TRANSACTION</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Purchase</td>
+                            <td>Toyota Prius</td>
+                            <td>0x71A...32F</td>
+                            <td class="hash">
+                                0xa83f...91bc
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Transfer</td>
+                            <td>Yamaha MT-07</td>
+                            <td>0x82A...91F</td>
+                            <td class="hash">
+                                0x61d2...0fa2
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Mint</td>
+                            <td>Tesla Model 3</td>
+                            <td>0x66E...71C</td>
+                            <td class="hash">
+                                0x7cc1...ab45
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Listed</td>
+                            <td>Isuzu D-Max</td>
+                            <td>0x44C...18D</td>
+                            <td class="hash">
+                                0x33b8...2d10
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <!-- Top Holders -->
+            <div class="panel">
+
+                <div class="panel-header">
+
+                    <div>
+                        <h2>Top Vehicle Holders</h2>
+                        <span>Top 10 asset holders</span>
+                    </div>
+
+                </div>
+
+
+                <div class="holder">
+
+                    <span class="rank">01</span>
+
+                    <div>
+                        <strong>0x82A...91F</strong>
+                        <small>14 vehicles</small>
+                    </div>
+
+                </div>
+
+
+                <div class="holder">
+
+                    <span class="rank">02</span>
+
+                    <div>
+                        <strong>0x71A...32F</strong>
+                        <small>11 vehicles</small>
+                    </div>
+
+                </div>
+
+
+                <div class="holder">
+
+                    <span class="rank">03</span>
+
+                    <div>
+                        <strong>0x93B...42A</strong>
+                        <small>9 vehicles</small>
+                    </div>
+
+                </div>
+
+
+                <div class="holder">
+
+                    <span class="rank">04</span>
+
+                    <div>
+                        <strong>0x44C...18D</strong>
+                        <small>8 vehicles</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Recently Registered Vehicles -->
+        <section class="panel vehicles-panel">
+
+            <div class="panel-header">
+
+                <div>
+                    <h2>Recently Registered Vehicles</h2>
+                    <span>Latest digital assets</span>
+                </div>
+
+                <button class="outline-button">
+                    View Marketplace
+                </button>
+
+            </div>
+
+
+            <div class="vehicle-grid">
+
+
+                <article class="vehicle-card">
+
+                    <div class="vehicle-image car">
+                        🚗
+                    </div>
+
+                    <div class="vehicle-info">
+
+                        <div class="vehicle-title">
+                            <h3>Toyota Prius</h3>
+                            <span>Car</span>
+                        </div>
+
+                        <div class="vehicle-details">
+
+                            <span>2018</span>
+                            <span>85,000 km</span>
+                            <span>V-001</span>
+
+                        </div>
+
+                        <strong class="vehicle-price">
+                            4.85 ETH
+                        </strong>
+
+                        <small>
+                            Owner: 0x71A...32F
+                        </small>
+
+                    </div>
+
+                </article>
+
+
+                <article class="vehicle-card">
+
+                    <div class="vehicle-image motorcycle">
+                        🏍️
+                    </div>
+
+                    <div class="vehicle-info">
+
+                        <div class="vehicle-title">
+                            <h3>Yamaha MT-07</h3>
+                            <span>Motorcycle</span>
+                        </div>
+
+                        <div class="vehicle-details">
+
+                            <span>2021</span>
+                            <span>22,400 km</span>
+                            <span>V-014</span>
+
+                        </div>
+
+                        <strong class="vehicle-price">
+                            2.10 ETH
+                        </strong>
+
+                        <small>
+                            Owner: 0x82A...91F
+                        </small>
+
+                    </div>
+
+                </article>
+
+
+                <article class="vehicle-card">
+
+                    <div class="vehicle-image van">
+                        🚐
+                    </div>
+
+                    <div class="vehicle-info">
+
+                        <div class="vehicle-title">
+                            <h3>Toyota HiAce</h3>
+                            <span>Van</span>
+                        </div>
+
+                        <div class="vehicle-details">
+
+                            <span>2020</span>
+                            <span>61,300 km</span>
+                            <span>V-022</span>
+
+                        </div>
+
+                        <strong class="vehicle-price">
+                            7.40 ETH
+                        </strong>
+
+                        <small>
+                            Owner: 0x93B...42A
+                        </small>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>
